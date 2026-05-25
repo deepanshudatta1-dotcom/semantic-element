@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food and Nutrition Blog</title>
+    <style>
+        /* Basic styling to make the layout clear and readable */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            overflow: hidden;
+        }
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        main {
+            flex: 3;
+            padding: 20px;
+            background: white;
+            margin-right: 20px;
+            border-radius: 5px;
+        }
+        aside {
+            flex: 1;
+            padding: 20px;
+            background: #f1f1f1;
+            border-radius: 5px;
+            height: fit-content;
+        }
+        article {
+            margin-bottom: 40px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+        figure {
+            margin: 20px 0;
+            text-align: center;
+            background: #fafafa;
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+        figcaption {
+            font-style: italic;
+            color: #666;
+            margin-top: 8px;
+        }
+        iframe {
+            max-width: 100%;
+            display: block;
+            margin: 20px 0;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            main {
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The Wholesome Plate</h1>
+        <p>Your Go-To Guide for Balanced Food and Nutrition</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#articles">Articles</a>
+        <a href="#videos">Videos</a>
+        <a href="#about">About Us</a>
+    </nav>
+
+    <div class="container">
+        
+        <main id="home">
+            
+            <article id="articles">
+                <h2>The Power of Macro-Nutrients</h2>
+                <p>Published on: May 25, 2026 | Author: Jane Doe</p>
+                
+                <p>Understanding carbohydrates, proteins, and healthy fats is essential for maintaining consistent energy levels throughout your day. Balancing these three macros supports metabolic health and fitness goals.</p>
+                
+                <figure>
+                    <img src="https://via.placeholder.com/600x300" alt="A balanced healthy meal plate" style="max-width:100%; height:auto;">
+                    <figcaption>Figure 1: An ideal plate layout showing proper proportions of greens, protein, and complex carbs.</figcaption>
+                </figure>
+                
+                <p>For a detailed breakdown of daily nutritional requirements, check out the official dietary guidelines on the <a href="https://www.nutrition.gov" target="_blank">Nutrition.gov website</a>.</p>
+            </article>
+
+            <article id="videos">
+                <h2>Easy Meal Prep For Busy Weeks</h2>
+                <p>Published on: May 24, 2026 | Author: John Smith</p>
+                
+                <p>Meal prepping doesn't have to take up your entire weekend. With just 45 minutes and a few fresh ingredients, you can set yourself up for a highly nutritious week ahead.</p>
+                
+                <h3>Video Tutorial: 5-Minute Healthy Smoothies</h3>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Nutrition Video Tutorial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </article>
+
+        </main>
+
+        <aside id="about">
+            <h3>Quick Nutrition Tip</h3>
+            <p><strong>Stay Hydrated!</strong> Sometimes body signals for hunger are actually just indicators that you are dehydrated. Try drinking a glass of water before reaching for a mid-afternoon snack.</p>
+            <hr>
+            <h3>Useful Links</h3>
+            <ul>
+                <li><a href="https://www.who.int" target="_blank">World Health Organization</a></li>
+                <li><a href="https://www.fda.gov" target="_blank">FDA Food Guidelines</a></li>
+            </ul>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Food and Nutrition Blog. Built with Semantic HTML.</p>
+    </footer>
+
+</body>
+</html>
